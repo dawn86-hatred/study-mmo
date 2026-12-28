@@ -24,13 +24,19 @@
 
 ## ✨ Features
 
-- **⏱️ Smart Study & Break Timer** — Custom study (`5–180 min`) and break (`1–60 min`) durations with direct keyboard input, classic RPG HP/Stamina bar, background sound alerts, and Windows desktop notifications.
-- **🛡️ 5 Playable Classes** — Warrior, Berserker, Mage, Necromancer (with autonomous Skeleton Archers), and Blessed One, each with their own skill tree and combat style.
+- **⏱️ Smart Study & Break Timer** — Custom study (`5–180 min`) and break (`1–60 min`) durations with direct keyboard input, classic RPG HP/Stamina bar, daily study time tracker (`Today Xh Ym`), background sound alerts, and Windows desktop notifications.
+- **🛡️ 5 Playable Classes** — Warrior, Berserker, Mage, Necromancer (with autonomous Skeleton Archers), and Blessed One (with HD isometric Grimoires), each with their own skill tree and combat style.
+- **⚔️ Synchronized Co-op Dungeons & Level-Scaled Mobs** — Progress through the same dungeon floors together with deterministic floor mobs, mob levels scaled to your party's average level + floor progression, and zero-lag co-op combat.
 - **👑 29 HD Cosmetic Sets** — Full dark-fantasy armor sets with class-specific weapons and dynamic skill/aura VFX colors synced to your equipped cosmetic.
 - **🤝 Live Co-op Parties & Chat** — Study alongside friends in real time, share dungeon rewards & party XP bonuses, and inspect each other's live animated characters.
 - **🏆 Live Ranking & Cloud Save** — Track total study time, level, and streaks across sessions with automatic cloud sync.
 
 ---
 
-## 📢 Latest Updates
+## 📢 Latest Updates (v1.6)
+- **Synchronized Party Dungeons & Level-Scaled Mobs:** All studying party members now fight the exact same floor, mob, and shared HP pool in real time, with mob levels scaled to Party Average Level + Floor Bonus (`+3` for Bosses) and automatic Dynamic Combat Authority handoff.
+- **Daily Study Time on Hero Card:** Your daily study progress (`Today Xh Ym`) is now displayed live right next to your Streak counter.
+- **HD Blessed One Grimoires:** All 29 cosmetic sets now feature high-definition thick isometric grimoires.
+- **Party Polish & Stability:** Fixed intermittent `[Idle]` status flickering while studying, improved party character formation spacing, and fixed session persistence & notifications.
+
 Check the full changelog on the [Releases page](https://github.com/dawn86-hatred/study-mmo/releases).
